@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.FitLife" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Main Brand Colors -->
+        <item name="colorPrimary">@color/fitlife_yellow</item>
+        <item name="colorPrimaryVariant">@color/fitlife_yellow_variant</item>
+        <item name="colorSecondary">@color/fitlife_yellow</item>
+
+        <!-- Dynamic Theme Colors (Applied to UI components) -->
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        
+        <!-- Text Colors for System Widgets (Calendar, Dialogs, etc.) -->
+        <item name="android:textColorPrimary">@color/text_primary_dark</item>
+        <item name="android:textColorSecondary">@color/text_secondary_dark</item>
+        
+        <!-- Background Colors for Cards/Sheets -->
+        <item name="colorSurface">@color/card_dark</item>
+        <item name="colorOnSurface">@color/text_primary_dark</item>
+    </style>
+
+    <!-- Dialog Theme Fixed for Dark Mode Visibility -->
+    <style name="CustomDialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="android:textColorPrimary">@color/text_primary_dark</item>
+        <item name="android:textColorSecondary">@color/text_secondary_dark</item>
+        <item name="colorSurface">@color/card_dark</item>
+    </style>
+
+    <!-- Calendar View specific theme fixes -->
+    <style name="CalenderViewWeekCustomText" parent="android:TextAppearance.DeviceDefault.Small">
+        <item name="android:textColor">@color/text_secondary_dark</item>
+    </style>
+
+    <style name="CalenderViewDateCustomText" parent="android:TextAppearance.DeviceDefault.Medium">
+        <item name="android:textColor">@color/text_primary_dark</item>
+    </style>
+
+    <style name="CalendarText" parent="Theme.FitLife">
+        <item name="android:calendarViewStyle">@style/MyCalendarView</item>
+    </style>
+
+    <style name="MyCalendarView" parent="android:Widget.CalendarView">
+        <item name="android:weekDayTextAppearance">@style/CalenderViewWeekCustomText</item>
+        <item name="android:dateTextAppearance">@style/CalenderViewDateCustomText</item>
+    </style>
+
+</resources>

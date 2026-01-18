@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand Colors -->
+    <color name="fitlife_yellow">#FFD700</color>
+    <color name="fitlife_yellow_variant">#FFC107</color>
+    <color name="fitlife_neon_yellow">#FFFF00</color>
+    <color name="error_red">#FF4B4B</color>
+
+    <!-- Theme Palettes -->
+    <color name="bg_dark">#000000</color>
+    <color name="card_dark">#1A1A1A</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#9E9E9E</color>
+
+    <color name="bg_light">#FFFFFF</color>
+    <color name="card_light">#F5F5F5</color>
+    <color name="text_primary_light">#000000</color>
+    <color name="text_secondary_light">#757575</color>
+
+    <!-- Legacy Compatibility (Aliases) - Essential to fix build errors -->
+    <color name="fitlife_bg_dark">#000000</color>
+    <color name="fitlife_card_dark">#1A1A1A</color>
+    <color name="fitlife_text_primary">#FFFFFF</color>
+    <color name="fitlife_text_secondary">#9E9E9E</color>
+    <color name="fitlife_text_primary_dark">#FFFFFF</color>
+    <color name="fitlife_text_secondary_dark">#9E9E9E</color>
+    <color name="fitlife_bottom_nav_icon_inactive">#666666</color>
+    <color name="ic_launcher_background">#000000</color>
+</resources>
